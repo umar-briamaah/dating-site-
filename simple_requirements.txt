@@ -1,0 +1,3 @@
+# Minimal requirements for simple version
+requests>=2.25.0
+aiohttp>=3.8.0

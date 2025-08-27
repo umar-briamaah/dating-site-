@@ -1,0 +1,35 @@
+{
+  "proxies": [
+    "http://username:password@proxy1.example.com:8080",
+    "http://username:password@proxy2.example.com:8080",
+    "http://username:password@proxy3.example.com:8080"
+  ],
+  "captcha_keys": {
+    "2captcha": "your_2captcha_api_key_here",
+    "anticaptcha": "your_anticaptcha_api_key_here"
+  },
+  "target_recipients": [
+    "user_id_1",
+    "user_id_2",
+    "user_id_3"
+  ],
+  "performance": {
+    "max_concurrent_accounts": 20,
+    "max_concurrent_messages": 50,
+    "connection_pool_size": 100,
+    "request_timeout": 30,
+    "retry_attempts": 3,
+    "backoff_factor": 2
+  },
+  "timing": {
+    "account_creation_delay": [60, 120],
+    "message_sending_delay": [30, 60],
+    "health_check_interval": 300,
+    "cleanup_interval": 3600
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "bypass.log",
+    "format": "%(asctime)s - %(levelname)s - %(message)s"
+  }
+}
